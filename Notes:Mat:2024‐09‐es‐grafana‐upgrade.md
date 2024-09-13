@@ -7,3 +7,7 @@ Unclear if new ES is connected or not. Can't seem to find the data source config
 Looks like new grafana doesn't recoginize us as org admins anymore. I can still get into the old admin account, so using that to update the ES connection.
 
 Opened https://github.com/Safecast/reporting/pull/13 for dev updates.
+
+New grafana required origin pass for posts, so added that to nginx config.
+
+Also per https://grafana.com/docs/grafana/latest/setup-grafana/configure-security/configure-authentication/github/#map-roles-using-github-teams it looks like the admin assignment syntax has changed a bit. Hopefully this fixes admin access.
