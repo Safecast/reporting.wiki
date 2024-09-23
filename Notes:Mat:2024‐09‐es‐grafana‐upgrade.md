@@ -11,3 +11,6 @@ Opened https://github.com/Safecast/reporting/pull/13 for dev updates.
 New grafana required origin pass for posts, so added that to nginx config.
 
 Also per https://grafana.com/docs/grafana/latest/setup-grafana/configure-security/configure-authentication/github/#map-roles-using-github-teams it looks like the admin assignment syntax has changed a bit. Hopefully this fixes admin access.
+
+
+`Comment for Rob. I did not update the Grafana. I tried many ways but was not successful. Eito-san did the upgrade.`
