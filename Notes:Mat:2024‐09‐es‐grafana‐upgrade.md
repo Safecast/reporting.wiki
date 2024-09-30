@@ -29,6 +29,6 @@ Looks like this is failing
 2024/09/30 05:37:30.189094 [INFO] Error occurred during build: Command parameters_cache failed
 ```
 
-Opened https://github.com/Safecast/ingest/pull/120 to fix. Failed on build. Looks like circle lost access to the repo.
+Opened https://github.com/Safecast/ingest/pull/120 to fix. Failed on build. Looks like circle lost access to the repo, this was apparently from deploy keys being removed. So I re-added it to the repo.
 
 The updated env is also using ruby 3.2.2, so might need to upgrade ingest to handle that as well.
