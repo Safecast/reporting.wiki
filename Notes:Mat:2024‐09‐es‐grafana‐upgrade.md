@@ -40,3 +40,5 @@ Next hit this:
 ```
 
 Looks like the version of pip we have in the container won't install botocore at a version that awsebcli is happy with. Looks like the circleci image for ruby 2.6.6 only has python 3.6 which botocore dropped support for last year. Will see if I can get ingest upgraded to a recent ruby and maybe move to github actions build.
+
+Got 3.8 working on the ruby image, so maybe don't need to upgrade. Next dealing with a mismatch between the latest ebcli and package.py. Might need to try https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb3-appversion.html
