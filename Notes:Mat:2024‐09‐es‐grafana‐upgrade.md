@@ -39,4 +39,4 @@ Next hit this:
  Could not find a version that satisfies the requirement botocore<1.36.0,>=1.35.0 (from awsebcli)
 ```
 
-Looks like the version of pip we have in the container won't install botocore at a version that awsebcli is happy with.
+Looks like the version of pip we have in the container won't install botocore at a version that awsebcli is happy with. Looks like the circleci image for ruby 2.6.6 only has python 3.6 which botocore dropped support for last year. Will see if I can get ingest upgraded to a recent ruby and maybe move to github actions build.
