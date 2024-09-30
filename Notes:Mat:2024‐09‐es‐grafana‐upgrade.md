@@ -19,3 +19,14 @@ I propose we switch the GeoMap that is maintained. Works fine for me.`
 ## sept 30
 
 Switching focus to ingest and getting data into ES.
+
+Looks like the platform may have been upgraded on the ingest workers to Ruby 3.2 running on 64bit Amazon Linux 2023/4.0.12 - the instance has been rebooted a couple times, but seems just offline. Terminating to get a fresh start up to see what might be missing.
+
+Looks like this is failing
+
+```
+2024/09/30 05:37:28.954951 [INFO] Running command: /opt/aws/bin/cfn-init -s arn:aws:cloudformation:us-west-2:985752656544:stack/awseb-e-sss3qhsn6h-stack/a863e520-ffd5-11ee-b62a-028434d2a9b3 -r AWSEBAutoScalingGroup --region us-west-2 --configsets Infra-EmbeddedPreBuild
+2024/09/30 05:37:30.189094 [INFO] Error occurred during build: Command parameters_cache failed
+```
+
+Opened https://github.com/Safecast/ingest/pull/120 to fix. Failed on build. Looks like circle lost access to the repo.
