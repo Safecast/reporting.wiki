@@ -32,3 +32,11 @@ Looks like this is failing
 Opened https://github.com/Safecast/ingest/pull/120 to fix. Failed on build. Looks like circle lost access to the repo, this was apparently from deploy keys being removed. So I re-added it to the repo.
 
 The updated env is also using ruby 3.2.2, so might need to upgrade ingest to handle that as well.
+
+Next hit this: 
+
+```
+ Could not find a version that satisfies the requirement botocore<1.36.0,>=1.35.0 (from awsebcli)
+```
+
+Looks like the version of pip we have in the container won't install botocore at a version that awsebcli is happy with.
