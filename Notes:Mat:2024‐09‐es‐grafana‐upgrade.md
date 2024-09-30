@@ -15,3 +15,7 @@ Also per https://grafana.com/docs/grafana/latest/setup-grafana/configure-securit
 
 `Comment from Rob (2024-09-23). I did not update the Grafana. I tried many ways but was not successful. Eito-san did the upgrade.
 I propose we switch the GeoMap that is maintained. Works fine for me.`
+
+## sept 30
+
+Switching focus to ingest and getting data into ES.
