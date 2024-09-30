@@ -30,3 +30,5 @@ Looks like this is failing
 ```
 
 Opened https://github.com/Safecast/ingest/pull/120 to fix. Failed on build. Looks like circle lost access to the repo.
+
+The updated env is also using ruby 3.2.2, so might need to upgrade ingest to handle that as well.
