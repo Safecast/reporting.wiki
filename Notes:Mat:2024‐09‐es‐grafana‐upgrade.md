@@ -50,3 +50,5 @@ Still need to fix the ingest build. Will work on an alternative build process us
 Got a command that should work in https://github.com/Safecast/ingest/pull/120 but circleci iam doesn't have the right access. Updating operations/terraform for that, but the locked version isn't available on Apple Silicon, so need to update terraform as well.
 
 https://github.com/Safecast/infrastructure/pull/45 opened, applied, merged to update terraform to latest. This allowed creation of the app version, but I can't deploy it to the new env because of a ruby version mismatch so ruby update for the ingest app is also required.
+
+I added a ruby version bump to https://github.com/Safecast/ingest/pull/120 but so far the tests won't run locally, so there's more work to do to get the app compatible with the latest-available ruby platform on beanstalk.
