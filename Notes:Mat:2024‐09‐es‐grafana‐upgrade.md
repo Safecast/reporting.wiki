@@ -48,3 +48,5 @@ Got 3.8 working on the ruby image, so maybe don't need to upgrade. Next dealing 
 Still need to fix the ingest build. Will work on an alternative build process using updated ebcli.
 
 Got a command that should work in https://github.com/Safecast/ingest/pull/120 but circleci iam doesn't have the right access. Updating operations/terraform for that, but the locked version isn't available on Apple Silicon, so need to update terraform as well.
+
+https://github.com/Safecast/infrastructure/pull/45 opened, applied, merged to update terraform to latest. This allowed creation of the app version, but I can't deploy it to the new env because of a ruby version mismatch so ruby update for the ingest app is also required.
