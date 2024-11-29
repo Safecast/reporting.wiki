@@ -72,3 +72,5 @@ safecast=> \dx
 ```
 
 Per https://serverfault.com/a/1130167 looks like postgres:11 image being based on debian 9 means we're unable to currently build a dev container for 11 with postgis. Will try the latest postgres versions. If it works I can use this as a chance to also update the DB.
+
+Made some progress on 16.1 which is available on RDS. If I can get everything passing I'll try deploying, if needed I"ll also upgrade RDS.
