@@ -55,4 +55,18 @@ I added a ruby version bump to https://github.com/Safecast/ingest/pull/120 but s
 
 ## Nov 29
 
-Looks like the dev version of postgres for ingest is still on 9, but [safecastingest-prd](https://us-west-2.console.aws.amazon.com/rds/home?region=us-west-2#database:id=safecastingest-prd;is-cluster=false) is 11.22, so will need a new dev image to upgrade ingest.
+Looks like the dev version of postgres for ingest is still on 9, but [safecastingest-prd](https://us-west-2.console.aws.amazon.com/rds/home?region=us-west-2#database:id=safecastingest-prd;is-cluster=false) is 11.22, so will need a new dev image to upgrade ingest. The RDS is still running postgis 2.5.1 which doesn't appear to be availble in the postgres:11 image. Will try what's available from apt.
+
+```
+[ec2-user@ip-172-31-12-53 ~]$ psql
+psql (11.5、サーバ 11.22)
+SSL 接続 (プロトコル: TLSv1.2、暗号化方式: ECDHE-RSA-AES256-GCM-SHA384、ビット長: 256、圧縮: オフ)
+"help" でヘルプを表示します。
+
+safecast=> \dx
+                                        インストール済みの拡張一覧
+   名前    | バージョン |  スキーマ  |                                説明                                 
+-----------+------------+------------+---------------------------------------------------------------------
+ plpgsql   | 1.0        | pg_catalog | PL/pgSQL procedural language
+ postgis   | 2.5.1      | public     | PostGIS geometry, geography, and raster spatial types and functions
+```
