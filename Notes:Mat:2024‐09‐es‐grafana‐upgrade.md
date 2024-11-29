@@ -52,3 +52,7 @@ Got a command that should work in https://github.com/Safecast/ingest/pull/120 bu
 https://github.com/Safecast/infrastructure/pull/45 opened, applied, merged to update terraform to latest. This allowed creation of the app version, but I can't deploy it to the new env because of a ruby version mismatch so ruby update for the ingest app is also required.
 
 I added a ruby version bump to https://github.com/Safecast/ingest/pull/120 but so far the tests won't run locally, so there's more work to do to get the app compatible with the latest-available ruby platform on beanstalk.
+
+## Nov 29
+
+Looks like the dev version of postgres for ingest is still on 9, but [safecastingest-prd](https://us-west-2.console.aws.amazon.com/rds/home?region=us-west-2#database:id=safecastingest-prd;is-cluster=false) is 11.22, so will need a new dev image to upgrade ingest.
