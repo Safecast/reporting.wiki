@@ -70,3 +70,5 @@ safecast=> \dx
  plpgsql   | 1.0        | pg_catalog | PL/pgSQL procedural language
  postgis   | 2.5.1      | public     | PostGIS geometry, geography, and raster spatial types and functions
 ```
+
+Per https://serverfault.com/a/1130167 looks like postgres:11 image being based on debian 9 means we're unable to currently build a dev container for 11 with postgis. Will try the latest postgres versions. If it works I can use this as a chance to also update the DB.
