@@ -84,3 +84,13 @@ Attempting to build new worker env
 ## Dec 1
 
 Client libs on eb were still attempting to install 11. Trying to update those to 16.1 as well.
+
+```
+2024/11/30 21:48:38.863122 [INFO] CommandService Response: {"status":"SUCCESS","api_version":"1.0","results":[{"status":"SUCCESS","msg":"Engine execution has succeeded.","returncode":0,"events":[{"msg":"Instance deployment completed successfully.","timestamp":1733003318863,"severity":"INFO"}]}]}
+
+2024/11/30 21:48:38.864220 [INFO] Platform Engine finished execution on command: app-deploy
+```
+
+So that's a healthy worker 4. Looks like the latest AMI is systemd, so upstart services for sqs reading will have to be updated to systemd units.
+
+Additionally it seems like env vars aren't getting populated into the ssh env which is surprising. Not sure how db migrate worked without them.
