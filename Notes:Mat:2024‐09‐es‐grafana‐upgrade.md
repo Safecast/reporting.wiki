@@ -80,3 +80,7 @@ Made some progress on 16.1 which is available on RDS. If I can get everything pa
 Build passed https://app.circleci.com/pipelines/github/Safecast/ingest/225/workflows/6e5680a1-80a9-4e06-9bda-5725a5a842f0/jobs/235
 
 Attempting to build new worker env
+
+## Dec 1
+
+Client libs on eb were still attempting to install 11. Trying to update those to 16.1 as well.
