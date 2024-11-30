@@ -96,3 +96,10 @@ So that's a healthy worker 4. Looks like the latest AMI is systemd, so upstart s
 Additionally it seems like env vars aren't getting populated into the ssh env which is surprising. Not sure how db migrate worked without them.
 
 Got what should be the basics going by yanking env vars from `/opt/elasticbeanstalk/deployment/env` and put a `raise` into the worker script to avoid it actually writing and clearing queues for now.
+
+The next issue has to do with the ES version change. Pretty sure `_template` isn't supported on 8 and we'll have to change to an ingest pipeline or stream.
+
+```
+I, [2024-11-30T22:11:22.532888 #8509]  INFO -- Workers::ElasticCloud: Starting real-time worker from https://sqs.us-west-2.amazonaws.com/985752656544/ingest-measurements-to-elasticcloud-prd to 40ad140d461d810ac41ed710b5c7a5b6.us-west-2.aws.found.io
+2024-11-30 22:11:22 +0000: PUT https://ingest:**************@40ad140d461d810ac41ed710b5c7a5b6.us-west-2.aws.found.io:9243/_template/ingest-measurements [status:410, request:0.039s, query:N/A]
+```
