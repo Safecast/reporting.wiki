@@ -94,3 +94,5 @@ Client libs on eb were still attempting to install 11. Trying to update those to
 So that's a healthy worker 4. Looks like the latest AMI is systemd, so upstart services for sqs reading will have to be updated to systemd units.
 
 Additionally it seems like env vars aren't getting populated into the ssh env which is surprising. Not sure how db migrate worked without them.
+
+Got what should be the basics going by yanking env vars from `/opt/elasticbeanstalk/deployment/env` and put a `raise` into the worker script to avoid it actually writing and clearing queues for now.
